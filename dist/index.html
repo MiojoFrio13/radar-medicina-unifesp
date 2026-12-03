@@ -1,0 +1,2950 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Simule sua nota de Medicina na Unifesp e compare com as cartilhas de aprovados."><title>Radar Medicina · Unifesp</title><style>:root{color-scheme:light;--paper:#f4f6fb;--white:#fff;--ink:#17213d;--mute:#53607b;--line:#dce2ef;--blue:#3347be;--navy:#192452;--lime:#d2ff9b;--soft:#edf0ff;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}button,input,select{font:inherit}button,a,input,select{touch-action:manipulation}button{cursor:pointer}a{color:var(--blue);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}:focus-visible{outline:3px solid #5368df;outline-offset:3px}[hidden]{display:none!important}.wrap{width:min(1200px,calc(100% - 64px));margin:auto}
+.top{border-bottom:1px solid var(--line);background:var(--white)}.mast{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font-size:19px;font-weight:750;letter-spacing:-.025em}.mark{display:grid;place-items:center;width:34px;height:34px;background:var(--blue);border-radius:10px}.mark span{width:19px;height:19px;border:1px solid white;border-radius:50%;position:relative}.mark span::before{content:"";position:absolute;inset:4px;border:1px solid white;border-radius:50%}.mark span::after{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:var(--lime);right:-1px;top:-1px}.mast nav{display:flex;gap:28px}.mast nav a{font-size:14px;font-weight:650;color:var(--mute);text-decoration:none}.mast nav a:hover{color:var(--blue)}
+.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;padding:44px 0 36px}.eyebrow{font-size:12px;font-weight:750;letter-spacing:.12em;color:var(--blue);margin:0 0 10px;display:flex;align-items:center;gap:8px}.eyebrow span{height:7px;width:7px;border-radius:50%;background:currentColor}.hero h1{margin:0;font-size:clamp(2.1rem,5vw,4.1rem);line-height:1.04;letter-spacing:-.065em;font-weight:760}.intro{margin:14px 0 0;color:var(--mute);max-width:610px;font-size:18px}.hero-meta{border-left:1px solid #cdd5e7;padding:0 0 1px 18px;flex-shrink:0}.hero-meta span{display:block;font-size:11px;letter-spacing:.10em;color:var(--mute);margin-bottom:3px;font-weight:720}.hero-meta strong{font-size:16px}.hero-meta b{color:var(--blue)}
+.workbench{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;align-items:start}.card,.score{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}.card{background:var(--white);box-shadow:0 8px 24px #28376708}.form,.comparison{padding:23px}.card-head,.section-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}h2{font-size:25px;letter-spacing:-.035em;line-height:1.15;margin:0}.card-head p,.section-head p:not(.eyebrow){margin:5px 0 0;color:var(--mute);font-size:15px}.quiet{border:0;background:var(--soft);border-radius:9px;color:var(--blue);padding:8px 13px;font-weight:700;font-size:14px;white-space:nowrap;min-height:37px}.quiet:hover{background:#e3e7ff}.quiet:disabled{color:var(--mute);opacity:.5;cursor:default}.outline{border:1px solid var(--line);background:white}.mode{display:flex;gap:5px;background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:4px;width:fit-content;margin:17px 0 0}.mode label{position:relative;cursor:pointer;font-size:14px;font-weight:650;padding:5px 13px;border-radius:7px;color:var(--mute)}.mode label:has(input:checked){background:var(--white);color:var(--blue);box-shadow:0 1px 4px #28376719}.mode input{position:absolute;opacity:0;width:1px;height:1px}.mode label:has(input:focus-visible){outline:3px solid #5368df}
+fieldset{padding:0;border:0;margin:15px 0 0;min-width:0}fieldset+fieldset{border-top:1px solid var(--line);padding-top:8px}legend{float:left;width:100%;margin-bottom:7px;font-weight:730;font-size:15px;display:flex;align-items:center;gap:8px}legend+div{clear:both}.step{border-radius:7px;background:var(--soft);color:var(--blue);font-size:11px;display:inline-grid;place-items:center;height:23px;width:25px}legend small{color:var(--mute);font-size:13px;font-weight:500;margin-left:auto}.form-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.form-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.form-grid label,.filters label{font-size:14px;font-weight:650;color:var(--mute);display:grid;gap:4px;min-width:0}.field{position:relative}.field span{position:absolute;right:8px;top:50%;transform:translateY(-50%);pointer-events:none;color:var(--mute);font-size:12px;font-weight:500}input:not([type=radio]),select{width:100%;border:1px solid #d4ddec;border-radius:8px;background:#fbfcff;color:var(--ink);height:38px;padding:0 10px}.field input{padding-right:35px;font-weight:650;font-variant-numeric:tabular-nums;appearance:textfield}.field input::-webkit-inner-spin-button,.field input::-webkit-outer-spin-button{appearance:none;margin:0}.field input::placeholder{color:#687797;font-weight:500}#direct{margin-top:18px}#manual{grid-template-columns:minmax(145px,220px)}.actions{display:flex;gap:8px;margin-top:19px}.primary{border:0;background:var(--blue);color:white;padding:10px 15px;border-radius:9px;min-height:43px;font-weight:700;flex:1}.primary:hover{background:#2639a7}.form-note,.fine{font-size:13px;color:var(--mute);margin:12px 0 0}
+.results{display:grid;gap:14px;min-width:0}.score{padding:22px 23px;background:radial-gradient(ellipse at 100% 0%,#4254b3 0,transparent 60%),var(--navy);color:white}.score .eyebrow{color:var(--lime);margin-bottom:0}.score-number{display:flex;align-items:baseline;gap:10px}.score-number strong{font-size:clamp(2.8rem,5vw,4rem);letter-spacing:-.065em;line-height:1.2;color:white;font-weight:760;font-variant-numeric:tabular-nums}.score-number span,.score p:not(.eyebrow){color:#e3e9ff}.score p:not(.eyebrow){margin:1px 0 13px;font-size:14px}.breakdown{border-top:1px solid #ffffff38;padding-top:11px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.breakdown span{font-size:11px;font-weight:700;letter-spacing:.075em;color:#d8e0ff}.breakdown strong{display:block;font-size:18px;color:white;letter-spacing:0;margin-top:1px}.comparison .card-head{margin-bottom:10px}.compare-row{padding:10px 0;border-bottom:1px solid var(--line)}.compare-row:last-child{border-bottom:0;padding-bottom:0}.compare-title{display:flex;align-items:baseline;justify-content:space-between;gap:7px;flex-wrap:wrap}.compare-title strong{font-size:16px}.compare-title span{font-size:13px;color:var(--mute)}.compare-row p{margin:5px 0 0;font-size:13px;color:var(--mute)}.compare-row .verdict{color:var(--ink);font-size:14px;font-weight:690}.meter{height:6px;border-radius:12px;background:#e8ecf8;position:relative;margin:9px 5px 0}.range,.pin{position:absolute}.range{height:100%;border-radius:10px;background:#9eaaff}.pin{width:10px;height:10px;top:-2px;border:2px solid white;outline:1px solid var(--blue);border-radius:50%;background:var(--blue);transform:translateX(-50%)}.fine{padding-top:10px;border-top:1px solid var(--line)}
+.history{margin-top:44px}.section-head{align-items:end;margin-bottom:16px}.section-head h2{font-size:36px}.section-head .eyebrow{margin-bottom:5px}.filters{display:flex;gap:12px;padding:17px 19px}.filters label{min-width:150px}.filters select{appearance:none;padding-right:32px;background:#fbfcff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='15' height='15' viewBox='0 0 24 24' fill='none' stroke='%2353607b' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 10px center}.stats{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);background:#f9faff}.stats div{padding:11px 19px}.stats div+div{border-left:1px solid var(--line)}.stats span{display:block;color:var(--mute);font-size:13px}.stats strong{font-size:24px;letter-spacing:-.03em}.table-note{padding:0 19px;font-size:14px;color:var(--mute)}.table-scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;white-space:nowrap}th,td{text-align:right;padding:9px 12px;border-bottom:1px solid var(--line);font-size:14px}th{background:var(--soft);font-size:13px;color:#3e507d}td:nth-child(4){font-weight:750;color:var(--blue)}tbody tr:hover{background:#f5f7ff}td:first-child,th:first-child{padding-left:19px;text-align:left}.pagination{display:flex;align-items:center;justify-content:space-between;padding:12px 19px;gap:8px;color:var(--mute);font-size:14px}.pagination div{display:flex;gap:5px}.source{padding:39px 0}.source h2{font-size:23px}.source p{max-width:830px;color:var(--mute);margin:10px 0;font-size:15px}.links{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;font-weight:650;margin-top:15px}footer{border-top:1px solid var(--line);padding:16px 0;color:var(--mute);font-size:14px}footer div{display:flex;justify-content:space-between}
+@media(max-width:900px){.wrap{width:calc(100% - 36px)}.workbench{gap:13px}.form,.comparison{padding:16px}.form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-meta{display:none}}
+@media(max-width:670px){.wrap{width:calc(100% - 26px)}.mast{height:auto;min-height:65px;flex-wrap:wrap;padding:9px 0;gap:7px 12px}.mast nav{gap:14px}.mast nav a{font-size:13px}.hero{padding:31px 0 23px}.intro{font-size:16px}.workbench{grid-template-columns:1fr}.hero .eyebrow{font-size:10px}.history{margin-top:32px}.section-head h2{font-size:27px}.section-head{align-items:flex-start}.filters{padding:12px;display:grid;grid-template-columns:1fr 1fr;gap:7px}.filters label{min-width:0}.stats div{padding:8px 10px}.stats span{font-size:12px}.stats strong{font-size:20px}.pagination{padding:10px 9px;font-size:12px}.pagination .quiet{padding:6px 8px;font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.score-gap{color:#a32d37;font-weight:700}.compare-row details{margin-top:8px;font-size:14px}.compare-row summary{cursor:pointer;font-weight:650;color:#293da2}.gap-list{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:5px}.gap-list li{display:flex;justify-content:space-between;gap:6px 12px;flex-wrap:wrap}.gap-list li span{color:var(--mute)}.history-tabs{display:flex;flex-wrap:wrap;gap:5px;border-bottom:1px solid var(--line);padding:0 14px}.history-tabs button{background:none;border:0;border-bottom:3px solid transparent;padding:10px 12px;color:var(--mute);font-weight:650}.history-tabs button[aria-selected=true]{border-color:var(--blue);color:var(--blue)}.average-panel{padding:14px}.average-panel h3{margin:0}.average-panel .table-note{padding-left:0;padding-right:0}.average-panel tbody th{font-weight:650;text-align:left}.average-panel .table-scroll{border:1px solid var(--line);border-radius:9px}
+.gap-units{margin:12px 0 5px}.gap-units legend{font-size:14px}.gap-units .mode{display:inline-flex;max-width:100%;flex-wrap:wrap}.gap-units .mode label{font-size:14px}.gap-reference{font-size:13px;color:var(--mute);margin:8px 0 0}.enem-goals{border-top:1px solid var(--line);margin-top:14px;padding-top:12px}.enem-goals h3{font-size:16px;margin:0}.enem-goals p{font-size:14px;color:var(--mute);margin:4px 0 10px}.enem-goal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.enem-goal{border:1px solid var(--line);border-radius:8px;padding:9px;min-width:0}.enem-goal h4{margin:0;font-size:14px}.enem-goal label{font-size:14px;display:grid;gap:3px}.enem-goal input{max-width:100px}.enem-goal-score,.enem-goal output{display:block;font-size:14px;margin:3px 0}.enem-goal output:empty{display:none}@media(max-width:360px){.enem-goal-grid{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header class="top"><div class="wrap mast"><a class="brand" href="#inicio"><i class="mark" aria-hidden="true"><span></span></i>Radar Medicina</a><nav aria-label="Navegação"><a href="#simulador">Simulador</a><a href="#historico">Notas dos aprovados</a><a href="#fontes">Fontes</a></nav></div></header>
+<main id="inicio" class="wrap">
+<section class="hero"><div><p class="eyebrow"><span></span> VESTIBULAR MISTO · AMPLA CONCORRÊNCIA</p><h1>Medicina na Unifesp</h1><p class="intro">Simule sua nota e veja onde ela ficaria entre as notas publicadas nas cartilhas de aprovados.</p></div><div class="hero-meta"><span>ESCOLA PAULISTA DE MEDICINA</span><strong>São Paulo <b>·</b> SP</strong></div></section>
+<section class="workbench" id="simulador" aria-label="Simulador e comparação">
+<form class="card form" id="form">
+<div class="card-head"><div><h2>Suas notas</h2><p>Use notas reais ou estimadas.</p></div><button id="example" class="quiet" type="button">Testar exemplo</button></div>
+<div class="mode"><label><input type="radio" name="modo" value="componentes" checked> Por prova</label><label><input type="radio" name="modo" value="final"> Nota final</label></div>
+<div id="components">
+<fieldset><legend><span class="step">01</span> ENEM <small>Acertos objetivos</small></legend><div class="form-grid" id="enem"></div></fieldset>
+<fieldset><legend><span class="step">02</span> Unifesp · Dia 1 <small>Línguas e redação</small></legend><div class="form-grid three" id="dia1"></div></fieldset>
+<fieldset><legend><span class="step">03</span> Unifesp · Dia 2 <small>Questões discursivas</small></legend><div class="form-grid" id="dia2"></div></fieldset>
+</div>
+<div id="direct" hidden><div id="manual" class="form-grid"></div></div>
+<div class="actions"><button class="primary" type="submit">Comparar minha nota</button><button class="quiet" id="clear" type="button">Limpar</button></div>
+<p class="form-note">Cálculo por prova conforme o edital Unifesp 2027. O ENEM entra por acertos. A redação é a da Unifesp.</p>
+</form>
+<div class="results">
+<section class="score" id="score" aria-live="polite"><p class="eyebrow">SUA NOTA FINAL</p><div class="score-number"><strong id="score-value">—</strong><span>/ 100</span></div><p id="score-note">Preencha suas notas para comparar.</p><div class="breakdown" id="breakdown"><span>ENEM<strong>—</strong></span><span>UNIFESP · DIA 1<strong>—</strong></span><span>UNIFESP · DIA 2<strong>—</strong></span></div></section>
+<section class="card comparison"><div class="card-head"><div><h2>Onde sua nota ficaria?</h2><p>Histórico de ampla concorrência · <a href="#historico">Ver as notas dos aprovados</a></p></div></div><fieldset class="gap-units" id="gap-units" hidden><legend>Como mostrar as diferenças?</legend><div class="mode"><label><input type="radio" name="gap-unit" value="normalized" checked> Pontos /100</label><label><input type="radio" id="gap-raw" name="gap-unit" value="raw"> Acertos e pontos brutos</label></div></fieldset>
+<div id="comparisons" aria-live="polite"></div>
+<section class="enem-goals" id="enem-goals" aria-labelledby="enem-goals-title" hidden><h3 id="enem-goals-title">ENEM por área</h3><p>As cartilhas desta base trazem referências para o total do ENEM. Defina uma meta pessoal por área para ver quantos acertos faltam em cada uma.</p><div class="enem-goal-grid" id="enem-goal-grid"></div></section>
+<p class="fine">A comparação usa a amostra publicada. A dificuldade e os critérios variam por edição.</p></section>
+</div>
+</section>
+<section id="historico" class="history">
+<div class="section-head"><div><p class="eyebrow"><span></span> CARTILHAS DE APROVADOS</p><h2>Histórico de notas</h2><p>Consulte as notas por prova, classificação e chamada direto na tabela.</p></div></div>
+<div class="card historical"><div class="filters"><label>Edição <select id="year"></select></label><label>Chamada <select id="calls"><option value="all">Todas as chamadas</option><option value="first">1ª chamada</option><option value="later">Chamadas seguintes</option></select></label></div>
+<div class="history-tabs" role="tablist" aria-label="Visualização das notas"><button id="records-tab" type="button" role="tab" aria-controls="records-panel" aria-selected="true">Notas individuais</button><button id="averages-tab" type="button" role="tab" aria-controls="averages-panel" aria-selected="false" tabindex="-1">Médias dos aprovados</button></div>
+<div id="records-panel" role="tabpanel" aria-labelledby="records-tab" tabindex="0">
+<div id="stats" class="stats"></div><p id="table-note" class="table-note"></p><div class="table-scroll" tabindex="0" aria-label="Tabela horizontal com notas dos aprovados"><table><thead><tr><th scope="col">Ano</th><th scope="col">Classif.</th><th scope="col">Chamada</th><th scope="col">Nota final</th><th scope="col">ENEM /100</th><th scope="col">Acertos ENEM</th><th scope="col">Port. /15</th><th scope="col">Inglês /10</th><th scope="col">Red. /50</th><th scope="col">Dia 1 /100</th><th scope="col">Bio /20</th><th scope="col">Quí /20</th><th scope="col">Fís /20</th><th scope="col">Mat /20</th><th scope="col">Dia 2 /100</th></tr></thead><tbody id="rows"></tbody></table></div><div class="pagination"><span id="page" aria-live="polite"></span><div><button type="button" class="quiet outline" id="prev">Anterior</button><button type="button" class="quiet outline" id="next">Próxima</button></div></div></div>
+<div id="averages-panel" class="average-panel" role="tabpanel" aria-labelledby="averages-tab" tabindex="0" hidden>
+<h3>Médias da ampla concorrência</h3>
+<p class="table-note">Cada média usa os registros com nota disponível na amostra das cartilhas, conforme a edição e a chamada selecionadas. O ENEM é comparado pela nota total, pois a base não tem notas por área.</p>
+<div class="table-scroll" tabindex="0" aria-label="Tabela horizontal com as médias dos aprovados"><table id="averages-table"></table></div>
+</div></div>
+</section>
+<section id="fontes" class="source"><h2>Fontes e metodologia</h2><p>As cartilhas são levantamentos das turmas. Elas registram parte dos aprovados e podem apresentar lacunas nas classificações. A menor nota registrada é uma referência da amostra. O ENEM aparece em escala de 0 a 100. A cartilha de 2026 também publica o total de acertos, com as três questões anuladas desconsideradas e divisor 180. As tabelas consultadas não trazem acertos por dia.</p><p>O simulador converte ENEM, dia 1 e dia 2 para a escala de 0 a 100 e tira a média simples. A comparação por classificação mostra os registros vizinhos de cada edição. Na presença de empate, aplica apenas a comparação por nota final.</p>
+<div class="links"><a href="https://www.prouni.pro.br/wp-content/uploads/2026/10/edital-vestibular-misto-unifesp-2027.pdf" target="_blank" rel="noopener">Edital Unifesp 2027</a><a href="https://pt.scribd.com/document/829260179/Cartilha-Turma-92-EPM-Unifesp-2024" target="_blank" rel="noopener">Cartilha 2024 · pp. 11–12</a><a href="https://pt.scribd.com/document/1014585855/Cartilha-UNIFESP-2025" target="_blank" rel="noopener">Cartilha 2025 · pp. 10–11</a><a href="https://drive.google.com/file/d/1tMUE2dQankItuQSPMh4uKsfmIDmkIFic/preview" target="_blank" rel="noopener">Cartilha 2026 · pp. 13–18</a><a href="https://showcase.desempenhosmed.com/cartilhas/Medicina/P%C3%BAblica/Sudeste/S%C3%A3o%20Paulo/Unifesp" target="_blank" rel="noopener">Acervo de cartilhas</a></div></section>
+</main><footer><div class="wrap">Radar Medicina <span>Unifesp · Sistema Misto</span></div></footer>
+<script>const editions = {
+ "2024": [
+  [
+   1,
+   1,
+   87.223,
+   14,
+   9,
+   50,
+   97.333,
+   19,
+   20,
+   19,
+   15,
+   91.25,
+   91.935
+  ],
+  [
+   3,
+   1,
+   91.688,
+   14,
+   10,
+   40.909,
+   86.545,
+   17,
+   20,
+   20,
+   20,
+   96.25,
+   91.488
+  ],
+  [
+   4,
+   1,
+   91.688,
+   13,
+   10,
+   45.455,
+   91.273,
+   19,
+   20,
+   17,
+   17,
+   91.25,
+   91.397
+  ],
+  [
+   5,
+   1,
+   89.455,
+   15,
+   9,
+   43.182,
+   89.576,
+   19,
+   20,
+   18,
+   18,
+   93.75,
+   90.924
+  ],
+  [
+   6,
+   1,
+   90.555,
+   15,
+   10,
+   43.182,
+   90.909,
+   18,
+   20,
+   16,
+   19,
+   91.25,
+   90.905
+  ],
+  [
+   11,
+   1,
+   89.445,
+   14,
+   10,
+   43.182,
+   89.576,
+   20,
+   20,
+   16,
+   17,
+   91.25,
+   90.09
+  ],
+  [
+   12,
+   1,
+   88.333,
+   14,
+   9,
+   45.455,
+   91.273,
+   19,
+   20,
+   18,
+   15,
+   90,
+   89.869
+  ],
+  [
+   13,
+   1,
+   91.11,
+   15,
+   10,
+   40.909,
+   87.879,
+   18,
+   18,
+   17,
+   19,
+   90,
+   89.663
+  ],
+  [
+   14,
+   1,
+   91.665,
+   13,
+   7,
+   45.455,
+   87.273,
+   19,
+   20,
+   18,
+   15,
+   90,
+   89.646
+  ],
+  [
+   17,
+   1,
+   91.113,
+   14,
+   9,
+   40.909,
+   85.212,
+   20,
+   19,
+   18,
+   16,
+   91.25,
+   89.192
+  ],
+  [
+   18,
+   1,
+   86.11,
+   15,
+   10,
+   45.455,
+   93.94,
+   18,
+   20,
+   17,
+   15,
+   87.5,
+   89.183
+  ],
+  [
+   19,
+   1,
+   92.223,
+   15,
+   10,
+   45.455,
+   93.94,
+   16,
+   17,
+   18,
+   14,
+   81.25,
+   89.138
+  ],
+  [
+   20,
+   1,
+   88.88,
+   14,
+   9,
+   43.182,
+   88.243,
+   18,
+   20,
+   19,
+   15,
+   90,
+   89.044
+  ],
+  [
+   22,
+   1,
+   85.555,
+   14,
+   10,
+   45.455,
+   92.607,
+   19,
+   18,
+   18,
+   16,
+   88.75,
+   88.971
+  ],
+  [
+   23,
+   1,
+   90.558,
+   15,
+   8,
+   45.455,
+   91.273,
+   19,
+   19,
+   14,
+   16,
+   85,
+   88.944
+  ],
+  [
+   24,
+   1,
+   87.778,
+   14,
+   10,
+   45.455,
+   92.607,
+   19,
+   17,
+   17,
+   16,
+   86.25,
+   88.878
+  ],
+  [
+   25,
+   1,
+   90,
+   15,
+   9,
+   40.909,
+   86.545,
+   18,
+   19,
+   18,
+   17,
+   90,
+   88.848
+  ],
+  [
+   27,
+   1,
+   87.778,
+   13,
+   9,
+   45.455,
+   89.94,
+   20,
+   19,
+   18,
+   14,
+   88.75,
+   88.823
+  ],
+  [
+   28,
+   1,
+   92.223,
+   15,
+   9,
+   40.909,
+   86.545,
+   17,
+   18,
+   20,
+   15,
+   87.5,
+   88.756
+  ],
+  [
+   33,
+   1,
+   88.89,
+   15,
+   10,
+   40.909,
+   87.879,
+   19,
+   19,
+   18,
+   15,
+   88.75,
+   88.506
+  ],
+  [
+   34,
+   1,
+   87.78,
+   15,
+   8,
+   40.909,
+   85.212,
+   18,
+   18,
+   18,
+   20,
+   92.5,
+   88.497
+  ],
+  [
+   35,
+   1,
+   86.668,
+   14,
+   8,
+   45.455,
+   89.94,
+   20,
+   16,
+   18,
+   17,
+   88.75,
+   88.453
+  ],
+  [
+   36,
+   1,
+   89.448,
+   15,
+   10,
+   43.182,
+   90.909,
+   18,
+   18,
+   17,
+   15,
+   85,
+   88.452
+  ],
+  [
+   38,
+   1,
+   90.003,
+   15,
+   10,
+   45.455,
+   93.94,
+   18,
+   16,
+   18,
+   13,
+   81.25,
+   88.398
+  ],
+  [
+   42,
+   1,
+   89.998,
+   15,
+   9,
+   45.455,
+   92.607,
+   15,
+   20,
+   17,
+   14,
+   82.5,
+   88.368
+  ],
+  [
+   43,
+   1,
+   86.668,
+   15,
+   9,
+   43.182,
+   89.576,
+   17,
+   17,
+   20,
+   17,
+   88.75,
+   88.331
+  ],
+  [
+   44,
+   1,
+   86.113,
+   14,
+   10,
+   45.455,
+   92.607,
+   16,
+   18,
+   19,
+   16,
+   86.25,
+   88.323
+  ],
+  [
+   47,
+   1,
+   83.333,
+   15,
+   10,
+   45.455,
+   93.94,
+   17,
+   20,
+   16,
+   17,
+   87.5,
+   88.258
+  ],
+  [
+   48,
+   1,
+   89.443,
+   14,
+   10,
+   40.909,
+   86.545,
+   19,
+   20,
+   17,
+   15,
+   88.75,
+   88.246
+  ],
+  [
+   49,
+   1,
+   88.333,
+   14,
+   8,
+   40.909,
+   83.879,
+   19,
+   18,
+   17,
+   20,
+   92.5,
+   88.237
+  ],
+  [
+   50,
+   1,
+   88.335,
+   14,
+   10,
+   45.455,
+   92.602,
+   18,
+   19,
+   15,
+   15,
+   83.75,
+   88.231
+  ],
+  [
+   51,
+   1,
+   84.448,
+   15,
+   10,
+   45.455,
+   93.94,
+   18,
+   18,
+   17,
+   16,
+   86.25,
+   88.213
+  ],
+  [
+   52,
+   1,
+   88.89,
+   14,
+   9,
+   43.182,
+   88.243,
+   19,
+   18,
+   18,
+   15,
+   87.5,
+   88.211
+  ],
+  [
+   53,
+   1,
+   86.11,
+   15,
+   10,
+   43.182,
+   90.909,
+   19,
+   20,
+   17,
+   14,
+   87.5,
+   88.173
+  ],
+  [
+   54,
+   1,
+   91.11,
+   15,
+   10,
+   43.182,
+   90.909,
+   17,
+   18,
+   16,
+   15,
+   82.5,
+   88.173
+  ],
+  [
+   55,
+   1,
+   89.998,
+   14,
+   9,
+   43.182,
+   88.243,
+   20,
+   17,
+   17,
+   15,
+   86.25,
+   88.164
+  ],
+  [
+   56,
+   1,
+   91.668,
+   15,
+   10,
+   34.091,
+   78.788,
+   19,
+   19,
+   19,
+   18,
+   93.75,
+   88.069
+  ],
+  [
+   57,
+   1,
+   91.113,
+   14,
+   9,
+   40.909,
+   85.212,
+   18,
+   18,
+   18,
+   16,
+   87.5,
+   87.942
+  ],
+  [
+   60,
+   1,
+   88.335,
+   15,
+   10,
+   45.455,
+   93.94,
+   18,
+   17,
+   14,
+   16,
+   81.25,
+   87.842
+  ],
+  [
+   61,
+   2,
+   88.888,
+   14,
+   9,
+   43.182,
+   88.243,
+   17,
+   18,
+   17,
+   17,
+   86.25,
+   87.794
+  ],
+  [
+   62,
+   2,
+   85,
+   15,
+   9,
+   43.182,
+   89.576,
+   19,
+   19,
+   18,
+   15,
+   88.75,
+   87.775
+  ],
+  [
+   63,
+   2,
+   85.555,
+   15,
+   10,
+   45.455,
+   93.94,
+   17,
+   20,
+   18,
+   12,
+   83.75,
+   87.748
+  ],
+  [
+   64,
+   2,
+   86.11,
+   15,
+   8,
+   43.182,
+   88.243,
+   20,
+   19,
+   17,
+   15,
+   88.75,
+   87.701
+  ],
+  [
+   65,
+   2,
+   87.778,
+   14,
+   9,
+   40.909,
+   85.212,
+   19,
+   19,
+   18,
+   16,
+   90,
+   87.663
+  ],
+  [
+   66,
+   2,
+   90,
+   15,
+   9,
+   40.909,
+   86.545,
+   19,
+   17,
+   17,
+   16,
+   86.25,
+   87.598
+  ],
+  [
+   67,
+   2,
+   89.998,
+   14,
+   10,
+   40.909,
+   86.545,
+   18,
+   18,
+   17,
+   16,
+   86.25,
+   87.598
+  ],
+  [
+   68,
+   2,
+   89.443,
+   14,
+   10,
+   43.182,
+   89.576,
+   18,
+   19,
+   16,
+   14,
+   83.75,
+   87.59
+  ],
+  [
+   69,
+   2,
+   89.445,
+   14,
+   9,
+   43.182,
+   88.243,
+   18,
+   18,
+   17,
+   15,
+   85,
+   87.563
+  ],
+  [
+   71,
+   2,
+   88.888,
+   13,
+   10,
+   45.455,
+   91.273,
+   18,
+   15,
+   18,
+   15,
+   82.5,
+   87.554
+  ],
+  [
+   72,
+   2,
+   90.558,
+   13,
+   10,
+   43.182,
+   88.243,
+   17,
+   18,
+   17,
+   15,
+   83.75,
+   87.517
+  ],
+  [
+   73,
+   2,
+   85.555,
+   14,
+   8,
+   43.182,
+   86.909,
+   20,
+   19,
+   18,
+   15,
+   90,
+   87.488
+  ],
+  [
+   74,
+   2,
+   88.333,
+   14,
+   9,
+   40.909,
+   85.212,
+   18,
+   20,
+   18,
+   15,
+   88.75,
+   87.432
+  ],
+  [
+   76,
+   2,
+   89.445,
+   14,
+   9,
+   40.909,
+   85.212,
+   19,
+   19,
+   19,
+   13,
+   87.5,
+   87.386
+  ],
+  [
+   77,
+   3,
+   85.55,
+   15,
+   10,
+   43.182,
+   90.909,
+   17,
+   19,
+   19,
+   14,
+   86.25,
+   87.386
+  ],
+  [
+   79,
+   3,
+   88.89,
+   14,
+   9,
+   43.182,
+   88.234,
+   17,
+   19,
+   17,
+   15,
+   85,
+   87.378
+  ],
+  [
+   80,
+   4,
+   88.89,
+   14,
+   9,
+   45.455,
+   91.273,
+   19,
+   17,
+   14,
+   16,
+   82.5,
+   87.369
+  ],
+  [
+   81,
+   6,
+   85,
+   15,
+   9,
+   43.182,
+   89.576,
+   18,
+   18,
+   17,
+   17,
+   87.5,
+   87.359
+  ]
+ ],
+ "2025": [
+  [
+   7,
+   1,
+   91.668,
+   13,
+   10,
+   46.429,
+   92.572,
+   18,
+   20,
+   20,
+   18,
+   95,
+   93.08
+  ],
+  [
+   16,
+   1,
+   91.113,
+   14,
+   10,
+   46.429,
+   93.905,
+   16,
+   19,
+   18,
+   20,
+   91.25,
+   92.089
+  ],
+  [
+   19,
+   1,
+   95,
+   15,
+   10,
+   42.857,
+   90.476,
+   14,
+   19,
+   19,
+   20,
+   90,
+   91.825
+  ],
+  [
+   21,
+   1,
+   92.778,
+   14,
+   9,
+   46.429,
+   92.572,
+   18,
+   17,
+   18,
+   19,
+   90,
+   91.783
+  ],
+  [
+   25,
+   1,
+   91.113,
+   13,
+   10,
+   46.429,
+   92.572,
+   16,
+   20,
+   16,
+   20,
+   90,
+   91.228
+  ],
+  [
+   28,
+   1,
+   92.223,
+   13,
+   10,
+   46.429,
+   92.572,
+   19,
+   18,
+   17,
+   17,
+   88.75,
+   91.182
+  ],
+  [
+   29,
+   1,
+   86.668,
+   14,
+   10,
+   46.429,
+   93.905,
+   18,
+   19,
+   18,
+   19,
+   92.5,
+   91.024
+  ],
+  [
+   30,
+   1,
+   92.778,
+   13,
+   10,
+   46.429,
+   92.572,
+   18,
+   19,
+   18,
+   15,
+   87.5,
+   90.951
+  ],
+  [
+   31,
+   1,
+   90,
+   14,
+   10,
+   46.429,
+   93.905,
+   17,
+   17,
+   20,
+   17,
+   88.75,
+   90.885
+  ],
+  [
+   32,
+   1,
+   91.113,
+   14,
+   10,
+   46.429,
+   93.905,
+   17,
+   17,
+   16,
+   20,
+   87.5,
+   90.839
+  ],
+  [
+   33,
+   1,
+   93.335,
+   13,
+   10,
+   42.857,
+   87.809,
+   17,
+   20,
+   19,
+   17,
+   91.25,
+   90.798
+  ],
+  [
+   34,
+   1,
+   87.223,
+   14,
+   10,
+   46.429,
+   93.905,
+   18,
+   18,
+   18,
+   19,
+   91.25,
+   90.793
+  ],
+  [
+   35,
+   1,
+   90.558,
+   13,
+   9,
+   44.643,
+   88.857,
+   18,
+   19,
+   18,
+   19,
+   92.5,
+   90.638
+  ],
+  [
+   36,
+   1,
+   90.558,
+   12,
+   10,
+   44.643,
+   88.857,
+   15,
+   20,
+   19,
+   20,
+   92.5,
+   90.637
+  ],
+  [
+   43,
+   1,
+   93.335,
+   14,
+   9,
+   42.485,
+   87.809,
+   18,
+   17,
+   18,
+   19,
+   90,
+   90.381
+  ],
+  [
+   45,
+   1,
+   87.22,
+   13,
+   9,
+   46.429,
+   91.239,
+   17,
+   19,
+   18,
+   20,
+   92.5,
+   90.32
+  ],
+  [
+   46,
+   1,
+   84.445,
+   13,
+   10,
+   46.429,
+   92.572,
+   17,
+   20,
+   18,
+   20,
+   93.75,
+   90.256
+  ],
+  [
+   48,
+   1,
+   89.443,
+   14,
+   9,
+   46.429,
+   92.572,
+   17,
+   18,
+   16,
+   20,
+   88.75,
+   90.255
+  ],
+  [
+   49,
+   1,
+   91.668,
+   14,
+   9,
+   42.857,
+   87.809,
+   17,
+   18,
+   20,
+   18,
+   91.25,
+   90.242
+  ],
+  [
+   53,
+   1,
+   91.113,
+   15,
+   10,
+   44.643,
+   92.857,
+   15,
+   17,
+   17,
+   20,
+   86.25,
+   90.072
+  ],
+  [
+   54,
+   1,
+   88.888,
+   14,
+   9,
+   46.429,
+   92.572,
+   16,
+   19,
+   16,
+   20,
+   88.75,
+   90.07
+  ],
+  [
+   58,
+   1,
+   87.225,
+   14,
+   10,
+   46.429,
+   93.905,
+   16,
+   19,
+   16,
+   20,
+   88.75,
+   89.96
+  ],
+  [
+   59,
+   2,
+   88.333,
+   13,
+   9,
+   44.643,
+   88.857,
+   17,
+   17,
+   20,
+   20,
+   92.5,
+   89.897
+  ],
+  [
+   60,
+   2,
+   91.668,
+   14,
+   10,
+   42.857,
+   89.143,
+   16,
+   20,
+   16,
+   19,
+   88.75,
+   89.845
+  ],
+  [
+   63,
+   2,
+   87.778,
+   15,
+   10,
+   46.429,
+   95.239,
+   19,
+   17,
+   16,
+   17,
+   86.25,
+   89.756
+  ],
+  [
+   64,
+   2,
+   83.888,
+   14,
+   10,
+   44.643,
+   91.524,
+   17,
+   20,
+   19,
+   19,
+   93.75,
+   89.721
+  ],
+  [
+   65,
+   2,
+   92.225,
+   14,
+   10,
+   39.286,
+   84.381,
+   17,
+   19,
+   18,
+   20,
+   92.5,
+   89.702
+  ],
+  [
+   66,
+   2,
+   90,
+   14,
+   10,
+   44.643,
+   91.524,
+   17,
+   20,
+   18,
+   15,
+   87.5,
+   89.675
+  ],
+  [
+   68,
+   2,
+   91.113,
+   13,
+   10,
+   44.643,
+   90.191,
+   16,
+   17,
+   20,
+   18,
+   88.75,
+   89.648
+  ],
+  [
+   71,
+   2,
+   90,
+   13,
+   10,
+   46.429,
+   92.572,
+   19,
+   14,
+   17,
+   19,
+   86.25,
+   89.607
+  ],
+  [
+   72,
+   2,
+   92.22,
+   13,
+   10,
+   44.643,
+   90.191,
+   17,
+   17,
+   16,
+   19,
+   86.25,
+   89.554
+  ],
+  [
+   73,
+   2,
+   89.445,
+   14,
+   10,
+   42.857,
+   89.143,
+   19,
+   19,
+   16,
+   18,
+   90,
+   89.529
+  ],
+  [
+   76,
+   2,
+   87.778,
+   14,
+   10,
+   42.857,
+   89.143,
+   19,
+   20,
+   18,
+   16,
+   91.25,
+   89.39
+  ],
+  [
+   78,
+   2,
+   87.778,
+   14,
+   10,
+   44.643,
+   91.524,
+   17,
+   20,
+   16,
+   18,
+   88.75,
+   89.351
+  ],
+  [
+   80,
+   2,
+   90.558,
+   11,
+   9,
+   44.643,
+   86.191,
+   15,
+   20,
+   19,
+   19,
+   91.25,
+   89.333
+  ],
+  [
+   81,
+   2,
+   88.888,
+   15,
+   10,
+   44.643,
+   92.857,
+   16,
+   18,
+   16,
+   19,
+   86.25,
+   89.332
+  ],
+  [
+   82,
+   2,
+   86.668,
+   14,
+   9,
+   46.429,
+   92.572,
+   19,
+   17,
+   17,
+   18,
+   88.75,
+   89.33
+  ],
+  [
+   83,
+   2,
+   91.665,
+   13,
+   8,
+   44.643,
+   87.524,
+   18,
+   19,
+   16,
+   18,
+   88.75,
+   89.313
+  ],
+  [
+   86,
+   2,
+   87.778,
+   13,
+   10,
+   46.429,
+   92.572,
+   18,
+   18,
+   16,
+   18,
+   87.5,
+   89.283
+  ],
+  [
+   87,
+   2,
+   88.888,
+   14,
+   10,
+   46.429,
+   93.905,
+   17,
+   18,
+   16,
+   17,
+   85,
+   89.264
+  ],
+  [
+   89,
+   3,
+   90,
+   13,
+   10,
+   46.429,
+   92.572,
+   16,
+   16,
+   18,
+   18,
+   85,
+   89.191
+  ],
+  [
+   90,
+   3,
+   86.11,
+   15,
+   9,
+   46.429,
+   93.905,
+   19,
+   19,
+   16,
+   16,
+   87.5,
+   89.172
+  ],
+  [
+   92,
+   3,
+   91.11,
+   13,
+   10,
+   46.429,
+   92.572,
+   17,
+   17,
+   16,
+   17,
+   83.75,
+   89.144
+  ],
+  [
+   95,
+   3,
+   88.335,
+   13,
+   10,
+   44.643,
+   90.191,
+   15,
+   18,
+   19,
+   19,
+   88.75,
+   89.092
+  ],
+  [
+   101,
+   4,
+   91.67,
+   12,
+   10,
+   44.643,
+   88.857,
+   17,
+   17,
+   15,
+   20,
+   86.25,
+   88.926
+  ],
+  [
+   108,
+   4,
+   89.998,
+   13,
+   10,
+   44.643,
+   90.191,
+   16,
+   17,
+   17,
+   19,
+   86.25,
+   88.813
+  ],
+  [
+   110,
+   4,
+   88.888,
+   12,
+   10,
+   46.429,
+   91.239,
+   17,
+   19,
+   14,
+   19,
+   86.25,
+   88.792
+  ],
+  [
+   113,
+   4,
+   86.111,
+   13,
+   10,
+   46.429,
+   92.572,
+   18,
+   17,
+   18,
+   17,
+   87.5,
+   88.727
+  ],
+  [
+   115,
+   4,
+   86.11,
+   12,
+   10,
+   46.429,
+   91.239,
+   16,
+   18,
+   18,
+   19,
+   88.75,
+   88.7
+  ],
+  [
+   116,
+   4,
+   87.223,
+   13,
+   10,
+   46.429,
+   92.572,
+   14,
+   16,
+   20,
+   19,
+   86.25,
+   88.682
+  ],
+  [
+   118,
+   4,
+   89.443,
+   13,
+   10,
+   42.857,
+   87.809,
+   18,
+   19,
+   15,
+   19,
+   88.75,
+   88.667
+  ],
+  [
+   120,
+   4,
+   89.445,
+   14,
+   9,
+   44.643,
+   90.191,
+   17,
+   19,
+   15,
+   18,
+   86.25,
+   88.629
+  ],
+  [
+   121,
+   5,
+   89.445,
+   15,
+   9,
+   46.429,
+   93.905,
+   16,
+   19,
+   13,
+   18,
+   82.5,
+   88.617
+  ],
+  [
+   122,
+   5,
+   88.335,
+   12,
+   10,
+   46.429,
+   91.239,
+   16,
+   19,
+   16,
+   18,
+   86.25,
+   88.608
+  ],
+  [
+   123,
+   5,
+   89.443,
+   13,
+   10,
+   46.429,
+   92.572,
+   16,
+   17,
+   15,
+   19,
+   83.75,
+   88.588
+  ]
+ ],
+ "2026": [
+  [
+   11,
+   1,
+   90,
+   14,
+   10,
+   46.429,
+   93.905,
+   14,
+   19,
+   20,
+   19,
+   90,
+   91.302,
+   162
+  ],
+  [
+   13,
+   1,
+   90.555,
+   14,
+   10,
+   46.429,
+   93.905,
+   15,
+   20,
+   19,
+   17,
+   88.75,
+   91.07,
+   163
+  ],
+  [
+   16,
+   1,
+   90,
+   14,
+   10,
+   46.429,
+   93.905,
+   15,
+   20,
+   17,
+   19,
+   88.75,
+   90.885,
+   162
+  ],
+  [
+   18,
+   1,
+   87.223,
+   15,
+   8,
+   48.214,
+   94.952,
+   18,
+   19,
+   17,
+   18,
+   90,
+   90.725,
+   157
+  ],
+  [
+   21,
+   1,
+   86.668,
+   13,
+   8,
+   46.429,
+   89.905,
+   18,
+   20,
+   20,
+   18,
+   95,
+   90.524,
+   156
+  ],
+  [
+   26,
+   1,
+   91.665,
+   13,
+   10,
+   44.071,
+   89.428,
+   16,
+   18,
+   20,
+   18,
+   90,
+   90.364,
+   165
+  ],
+  [
+   28,
+   1,
+   88.89,
+   14,
+   9,
+   44.643,
+   90.191,
+   16,
+   20,
+   19,
+   18,
+   91.25,
+   90.11,
+   160
+  ],
+  [
+   29,
+   1,
+   91.113,
+   14,
+   10,
+   44.643,
+   91.524,
+   15,
+   18,
+   20,
+   17,
+   87.5,
+   90.046,
+   164
+  ],
+  [
+   30,
+   1,
+   88.89,
+   13,
+   9,
+   46.429,
+   91.239,
+   16,
+   19,
+   17,
+   20,
+   90,
+   90.043,
+   160
+  ],
+  [
+   33,
+   1,
+   87.223,
+   13,
+   9,
+   44.643,
+   90.191,
+   18,
+   19,
+   19,
+   18,
+   92.5,
+   89.97,
+   157
+  ],
+  [
+   34,
+   1,
+   87.223,
+   14,
+   10,
+   46.429,
+   93.905,
+   16,
+   20,
+   16,
+   19,
+   88.75,
+   89.959,
+   157
+  ],
+  [
+   35,
+   1,
+   87.223,
+   14,
+   10,
+   46.429,
+   93.905,
+   16,
+   18,
+   19,
+   18,
+   88.75,
+   89.959,
+   157
+  ],
+  [
+   36,
+   1,
+   88.333,
+   15,
+   7,
+   44.643,
+   88.857,
+   14,
+   20,
+   20,
+   20,
+   92.5,
+   89.897,
+   159
+  ],
+  [
+   37,
+   1,
+   89.445,
+   15,
+   10,
+   46.429,
+   95.239,
+   13,
+   19,
+   19,
+   17,
+   85,
+   89.895,
+   161
+  ],
+  [
+   39,
+   1,
+   87.223,
+   11,
+   10,
+   46.429,
+   89.905,
+   19,
+   18,
+   19,
+   18,
+   92.5,
+   89.876,
+   157
+  ],
+  [
+   41,
+   1,
+   86.668,
+   14,
+   9,
+   46.429,
+   92.572,
+   14,
+   19,
+   20,
+   19,
+   90,
+   89.747,
+   156
+  ],
+  [
+   44,
+   1,
+   87.778,
+   14,
+   10,
+   46.429,
+   93.905,
+   13,
+   20,
+   20,
+   17,
+   87.5,
+   89.728,
+   158
+  ],
+  [
+   45,
+   1,
+   88.89,
+   14,
+   10,
+   44.643,
+   91.524,
+   15,
+   19,
+   18,
+   19,
+   88.75,
+   89.721,
+   160
+  ],
+  [
+   49,
+   1,
+   86.111,
+   11,
+   10,
+   44.643,
+   87.524,
+   19,
+   20,
+   20,
+   17,
+   95,
+   89.546,
+   155
+  ],
+  [
+   53,
+   1,
+   86.668,
+   14,
+   10,
+   44.643,
+   91.524,
+   16,
+   18,
+   20,
+   18,
+   90,
+   89.397,
+   156
+  ],
+  [
+   54,
+   1,
+   85,
+   13,
+   10,
+   44.071,
+   89.428,
+   18,
+   20,
+   18,
+   19,
+   93.75,
+   89.394,
+   153
+  ],
+  [
+   55,
+   1,
+   91.665,
+   14,
+   9,
+   44.643,
+   90.191,
+   15,
+   19,
+   20,
+   15,
+   86.25,
+   89.37,
+   165
+  ],
+  [
+   57,
+   1,
+   88.89,
+   12,
+   10,
+   44.643,
+   88.857,
+   15,
+   19,
+   20,
+   18,
+   90,
+   89.249,
+   160
+  ],
+  [
+   58,
+   1,
+   91.113,
+   13,
+   10,
+   44.643,
+   90.191,
+   16,
+   17,
+   17,
+   19,
+   86.25,
+   89.184,
+   164
+  ],
+  [
+   61,
+   2,
+   89.444,
+   14,
+   10,
+   46.429,
+   93.905,
+   15,
+   16,
+   19,
+   17,
+   83.75,
+   89.033,
+   161
+  ],
+  [
+   64,
+   2,
+   85.555,
+   15,
+   9,
+   46.429,
+   93.905,
+   17,
+   18,
+   19,
+   16,
+   87.5,
+   88.987,
+   154
+  ],
+  [
+   65,
+   2,
+   86.668,
+   14,
+   10,
+   44.643,
+   91.524,
+   14,
+   20,
+   20,
+   17,
+   88.75,
+   88.98,
+   156
+  ],
+  [
+   69,
+   2,
+   85.555,
+   13,
+   9,
+   46.429,
+   91.239,
+   14,
+   20,
+   20,
+   18,
+   90,
+   88.932,
+   154
+  ],
+  [
+   73,
+   2,
+   83.89,
+   13,
+   10,
+   44.643,
+   90.191,
+   16,
+   18,
+   20,
+   20,
+   92.5,
+   88.86,
+   151
+  ],
+  [
+   77,
+   2,
+   86.111,
+   13,
+   10,
+   46.429,
+   92.572,
+   13,
+   19,
+   19,
+   19,
+   87.5,
+   88.727,
+   155
+  ],
+  [
+   78,
+   2,
+   87.223,
+   14,
+   9,
+   44.643,
+   90.191,
+   13,
+   20,
+   20,
+   18,
+   88.75,
+   88.721,
+   157
+  ],
+  [
+   79,
+   2,
+   88.333,
+   13,
+   10,
+   42.857,
+   87.809,
+   14,
+   19,
+   19,
+   20,
+   90,
+   88.715,
+   159
+  ],
+  [
+   83,
+   2,
+   87.223,
+   10,
+   10,
+   44.643,
+   86.191,
+   16,
+   20,
+   20,
+   18,
+   92.5,
+   88.638,
+   157
+  ],
+  [
+   84,
+   2,
+   83.333,
+   13,
+   10,
+   46.429,
+   92.572,
+   14,
+   19,
+   19,
+   20,
+   90,
+   88.635,
+   150
+  ],
+  [
+   85,
+   2,
+   90.555,
+   14,
+   9,
+   42.857,
+   87.809,
+   14,
+   19,
+   20,
+   17,
+   87.5,
+   88.621,
+   163
+  ],
+  [
+   87,
+   2,
+   89.444,
+   12,
+   9,
+   44.643,
+   87.524,
+   18,
+   18,
+   19,
+   16,
+   88.75,
+   88.572,
+   161
+  ],
+  [
+   92,
+   2,
+   87.223,
+   15,
+   10,
+   44.643,
+   92.857,
+   14,
+   18,
+   20,
+   16,
+   85,
+   88.36,
+   157
+  ],
+  [
+   93,
+   3,
+   90,
+   12,
+   9,
+   44.643,
+   87.524,
+   15,
+   20,
+   19,
+   16,
+   87.5,
+   88.341,
+   162
+  ],
+  [
+   96,
+   3,
+   87.223,
+   14,
+   10,
+   46.429,
+   93.905,
+   12,
+   19,
+   18,
+   18,
+   83.75,
+   88.293,
+   157
+  ],
+  [
+   97,
+   3,
+   87.223,
+   14,
+   10,
+   46.429,
+   93.905,
+   9,
+   19,
+   19,
+   20,
+   83.75,
+   88.292,
+   157
+  ],
+  [
+   100,
+   3,
+   87.223,
+   14,
+   8,
+   46.429,
+   91.239,
+   16,
+   20,
+   17,
+   16,
+   86.25,
+   88.237,
+   157
+  ],
+  [
+   101,
+   3,
+   89.444,
+   11,
+   10,
+   41.071,
+   82.761,
+   16,
+   19,
+   19,
+   20,
+   92.5,
+   88.235,
+   161
+  ],
+  [
+   102,
+   3,
+   90.555,
+   14,
+   10,
+   42.857,
+   89.143,
+   10,
+   20,
+   18,
+   20,
+   85,
+   88.233,
+   163
+  ],
+  [
+   107,
+   3,
+   89.444,
+   11,
+   10,
+   44.643,
+   87.524,
+   15,
+   20,
+   17,
+   18,
+   87.5,
+   88.156,
+   161
+  ],
+  [
+   110,
+   3,
+   91.665,
+   13,
+   8,
+   41.071,
+   82.761,
+   17,
+   18,
+   18,
+   18,
+   90,
+   88.142,
+   165
+  ],
+  [
+   115,
+   4,
+   90,
+   14,
+   10,
+   42.857,
+   89.143,
+   16,
+   20,
+   18,
+   14,
+   85,
+   88.048,
+   162
+  ],
+  [
+   116,
+   4,
+   85,
+   15,
+   9,
+   42.857,
+   89.143,
+   14,
+   19,
+   19,
+   20,
+   90,
+   88.047,
+   153
+  ],
+  [
+   117,
+   4,
+   88.89,
+   14,
+   9,
+   44.643,
+   90.191,
+   14,
+   20,
+   16,
+   18,
+   85,
+   88.026,
+   160
+  ],
+  [
+   118,
+   4,
+   86.111,
+   14,
+   10,
+   42.857,
+   89.143,
+   16,
+   18,
+   19,
+   18,
+   88.75,
+   88.001,
+   155
+  ],
+  [
+   119,
+   4,
+   88.89,
+   13,
+   10,
+   46.429,
+   92.572,
+   12,
+   18,
+   20,
+   16,
+   82.5,
+   87.987,
+   160
+  ],
+  [
+   120,
+   5,
+   83.89,
+   14,
+   8,
+   46.429,
+   91.239,
+   16,
+   19,
+   19,
+   17,
+   88.75,
+   87.959,
+   151
+  ],
+  [
+   121,
+   5,
+   91.113,
+   13,
+   10,
+   44.643,
+   90.191,
+   17,
+   16,
+   16,
+   17,
+   82.5,
+   87.935,
+   164
+  ],
+  [
+   123,
+   5,
+   87.223,
+   15,
+   10,
+   46.429,
+   95.239,
+   15,
+   19,
+   14,
+   17,
+   81.25,
+   87.903,
+   157
+  ],
+  [
+   126,
+   7,
+   85.555,
+   14,
+   10,
+   42.857,
+   89.143,
+   17,
+   18,
+   19,
+   19,
+   88.75,
+   87.816,
+   154
+  ],
+  [
+   127,
+   7,
+   88.333,
+   13,
+   9,
+   44.643,
+   88.857,
+   14,
+   18,
+   20,
+   17,
+   86.25,
+   87.813,
+   159
+  ],
+  [
+   129,
+   8,
+   86.668,
+   14,
+   9,
+   42.857,
+   87.809,
+   18,
+   20,
+   16,
+   17,
+   88.75,
+   87.741,
+   156
+  ],
+  [
+   130,
+   8,
+   85.555,
+   12,
+   9,
+   42.857,
+   85.143,
+   16,
+   19,
+   19,
+   20,
+   92.5,
+   87.734,
+   154
+  ]
+ ]
+};
+"use strict";
+const byId = (id) => document.getElementById(id);
+const format = (value, digits = 3) => value.toLocaleString("pt-BR", {minimumFractionDigits: digits, maximumFractionDigits: digits});
+const yearList = Object.keys(editions).map(Number).sort((a, b) => b - a);
+const groups = {
+  enem: [["ling", "Linguagens", 45, 40], ["hum", "Humanas", 45, 41], ["nat", "Natureza", 45, 39], ["enemMat", "Matemática", 45, 42]],
+  dia1: [["port", "Português", 15, 14], ["ing", "Inglês", 10, 10], ["red", "Redação", 50, 45]],
+  dia2: [["bio", "Biologia", 20, 18], ["qui", "Química", 20, 18], ["fis", "Física", 20, 17], ["mat", "Matemática", 20, 18]],
+  manual: [["final", "Nota final", 100, 89.7]],
+};
+const fields = Object.values(groups).flat();
+byId("enem-goal-grid").innerHTML = groups.enem.map(([id, label, max]) =>
+  '<div class="enem-goal"><h4>' + label + '</h4><span class="enem-goal-score" id="current-' + id + '"></span>' +
+  '<label>Meta de acertos em ' + label + '<input type="number" id="goal-' + id +
+  '" min="0" max="' + max + '" step="1" inputmode="numeric" placeholder="—"></label>' +
+  '<output for="goal-' + id + '" id="goal-result-' + id + '" aria-live="polite"></output></div>'
+).join("");
+for (const [group, specs] of Object.entries(groups)) {
+  byId(group).innerHTML = specs.map(([id, label, max]) => {
+    const fractional = id === "red" || id === "final";
+    return '<label for="' + id + '">' + label + '<span class="field"><input type="number" id="' + id + '" min="0" max="' + max + '" step="' + (fractional ? 'any' : '1') + '" inputmode="' + (fractional ? 'decimal' : 'numeric') + '" placeholder="—" required><span aria-hidden="true">/ ' + max + '</span></span></label>';
+  }).join("");
+}
+byId("year").innerHTML = '<option value="all">Todas as edições</option>' + yearList.map((year) => '<option>' + year + '</option>').join("");
+const form = byId("form");
+const pageSize = 12;
+let currentPage = 1;
+let result = null;
+
+function setMode() {
+  const manual = form.elements.modo.value === "final";
+  byId("components").hidden = manual;
+  byId("direct").hidden = !manual;
+  for (const [id] of fields) byId(id).disabled = (id === "final") !== manual;
+}
+
+function normalize(enem, objective, essay, specific) {
+  const parts = [enem * 100 / 180, (objective + essay) * 100 / 75, specific * 100 / 80];
+  const score = Math.round(parts.reduce((sum, part) => sum + part, 0) * 1000 / 3) / 1000;
+  return {score, parts, eligible: enem > 0 && essay > 0 && specific > 0 && score >= 50};
+}
+
+function collectResult() {
+  const value = (id) => byId(id).valueAsNumber;
+  if (form.elements.modo.value === "final") return {score: Math.round(value("final") * 1000) / 1000, parts: null, eligible: value("final") >= 50};
+  const sum = (group) => groups[group].reduce((total, [id]) => total + value(id), 0);
+  const calculated = normalize(sum("enem"), value("port") + value("ing"), value("red"), sum("dia2"));
+  const scores = Object.fromEntries(fields.filter(([id]) => id !== "final").map(([id]) => [id, value(id)]));
+  return {...calculated, fields: scores};
+}
+
+function sliceByCalls(rows) {
+  const selected = byId("calls").value;
+  if (selected === "first") return rows.filter((row) => row[1] === 1);
+  if (selected === "later") return rows.filter((row) => row[1] > 1);
+  return rows;
+}
+
+function selectedYears() {
+  return byId("year").value === "all" ? yearList : [Number(byId("year").value)];
+}
+
+const scoreOf = (row) => row[12];
+const metrics = [
+  {label: "Nota final", max: 100, column: 12},
+  {label: "ENEM", max: 100, column: 2, part: 0},
+  {label: "Unifesp · Dia 1", max: 100, column: 6, part: 1},
+  {label: "Português", max: 15, column: 3, field: "port"},
+  {label: "Inglês", max: 10, column: 4, field: "ing"},
+  {label: "Redação", max: 50, column: 5, field: "red"},
+  {label: "Unifesp · Dia 2", max: 100, column: 11, part: 2},
+  {label: "Biologia", max: 20, column: 7, field: "bio"},
+  {label: "Química", max: 20, column: 8, field: "qui"},
+  {label: "Física", max: 20, column: 9, field: "fis"},
+  {label: "Matemática", max: 20, column: 10, field: "mat"},
+  {label: "Acertos ENEM", max: 180, column: 13},
+];
+
+function average(rows, column) {
+  const values = rows.map(column).filter(Number.isFinite);
+  return values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : null;
+}
+
+function renderAverages() {
+  const cohorts = selectedYears().map((year) => ({label: year, rows: sliceByCalls(editions[year])}));
+  if (cohorts.length > 1) cohorts.unshift({label: "Todas as edições", rows: cohorts.flatMap(({rows}) => rows)});
+  const heading = cohorts.map(({label}) => '<th scope="col">' + label + '</th>').join("");
+  const counts = cohorts.map(({rows}) => "<td>" + rows.length + "</td>").join("");
+  const averages = metrics.map(({label, max, column}) => {
+    const values = cohorts.map(({rows}) => {
+      const mean = average(rows, (row) => row[column]);
+      return "<td>" + (mean === null ? "Sem dados" : format(mean, 2)) + "</td>";
+    }).join("");
+    return '<tr><th scope="row">' + label + ' /' + max + '</th>' + values + '</tr>';
+  }).join("");
+  byId("averages-table").innerHTML = '<thead><tr><th scope="col">Nota</th>' + heading +
+    '</tr></thead><tbody><tr><th scope="row">Registros na amostra</th>' + counts + '</tr>' + averages + '</tbody>';
+}
+
+const rawExamMaxima = [180, 75, 80];
+
+function renderComponentGaps(rows, raw) {
+  const gaps = metrics.flatMap(({label, max, column, part, field}) => {
+    if (part === undefined && !field) return [];
+    const enemHits = raw && part === 0;
+    const rawMax = field ? max : rawExamMaxima[part];
+    const scale = raw ? rawMax : 100;
+    const score = field ? result.fields[field] * scale / max : result.parts[part] * scale / 100;
+    const mean = average(rows, (row) => {
+      if (enemHits) return row[13] ?? Math.round(row[column] * 180 / 100);
+      return row[column] * scale / max;
+    });
+    if (mean === null) return [];
+    const difference = enemHits ? Math.ceil(mean) - Math.round(score) :
+      (Math.round(mean * 100) - Math.round(score * 100)) / 100;
+    if (difference <= 0) return [];
+    const unit = enemHits ? (difference === 1 ? "acerto" : "acertos") : "pts";
+    const estimate = enemHits && rows.some((row) => !Number.isFinite(row[13]));
+    return [{label, scale, score, mean, difference, unit, enemHits, estimate}];
+  });
+  if (!gaps.length) return '<p>Todas as notas por prova atingem a média da amostra neste recorte.</p>';
+  const details = gaps.map(({label, scale, score, mean, difference, unit, enemHits, estimate}) =>
+    '<li><strong>' + label + (enemHits ? ' · acertos' : '') + ' /' + scale + '</strong><span>Sua nota ' +
+      format(score, enemHits ? 0 : 2) + ' · Média' + (estimate ? ' estimada ' : ' ') + format(mean, 2) +
+      ' · <b class="score-gap">' + (enemHits && difference === 1 ? 'Falta ' : 'Faltam ') +
+      format(difference, enemHits ? 0 : 2) + ' ' + unit + '</b></span></li>'
+  ).join("");
+  const reference = gaps.some(({estimate}) => estimate) ?
+    '<p class="gap-reference">Total de acertos estimado a partir da nota do ENEM publicada na cartilha.</p>' : '';
+  return '<details open><summary>Notas por prova abaixo da média (' + gaps.length + ')</summary><ul class="gap-list">' +
+    details + '</ul>' + reference + '</details>';
+}
+
+function renderEnemGoals() {
+  const visible = Boolean(result?.parts && byId("gap-raw").checked);
+  byId("enem-goals").hidden = !visible;
+  if (!visible) return;
+  for (const [id, , max] of groups.enem) {
+    const score = result.fields[id];
+    const input = byId("goal-" + id);
+    const target = input.valueAsNumber;
+    byId("current-" + id).textContent = score + " de " + max + " acertos";
+    const output = byId("goal-result-" + id);
+    const valid = Number.isInteger(target) && target >= 0 && target <= max;
+    const gap = target - score;
+    output.classList.toggle("score-gap", valid && gap > 0);
+    output.textContent = input.validity.badInput ? "Digite um número inteiro de 0 a " + max + "." :
+      input.value === "" ? "" : !valid ? "Use uma meta de 0 a " + max + " acertos inteiros." :
+      gap <= 0 ? "Meta atingida." : gap === 1 ? "Falta 1 acerto." : "Faltam " + gap + " acertos.";
+  }
+}
+
+function summarize(rows) {
+  const scores = rows.map(scoreOf).sort((a, b) => a - b);
+  const middle = Math.floor(scores.length / 2);
+  const median = scores.length % 2 ? scores[middle] : (scores[middle - 1] + scores[middle]) / 2;
+  return {min: scores[0], median, max: scores.at(-1)};
+}
+
+function referenceText(rows, score) {
+  const tied = rows.filter((row) => scoreOf(row) === score);
+  if (tied.length) return "Empate por nota com " + tied.map((row) => row[0] + "º lugar").join(" e ") + " da edição.";
+  const above = rows.filter((row) => scoreOf(row) > score).at(-1);
+  const below = rows.find((row) => scoreOf(row) < score);
+  if (!above) return "Acima do " + below[0] + "º lugar, melhor nota deste recorte.";
+  if (!below) return "Abaixo do " + above[0] + "º lugar, menor nota deste recorte.";
+  return "Entre o " + above[0] + "º e o " + below[0] + "º lugar da edição.";
+}
+
+function renderComparison() {
+  const raw = byId("gap-raw").checked;
+  byId("gap-units").hidden = !result?.parts;
+  renderEnemGoals();
+  const minScale = Math.min(80, Math.floor(result?.score ?? 80));
+  const position = (score) => (score - minScale) / (100 - minScale) * 100;
+  byId("comparisons").innerHTML = selectedYears().map((year) => {
+    const rows = sliceByCalls(editions[year]);
+    if (!rows.length) return '<div class="compare-row"><strong>' + year + '</strong><p>Sem notas neste recorte.</p></div>';
+    const {min, max} = summarize(rows);
+    const firstCall = editions[year].filter((row) => row[1] === 1);
+    const lastFirstCallScore = firstCall.length ? summarize(firstCall).min : null;
+    const score = result?.score;
+    const allowed = result && result.eligible;
+    const verdict = !allowed ? "" :
+      score < min ? "Abaixo da faixa publicada" :
+      byId("calls").value !== "later" && lastFirstCallScore !== null && score >= lastFirstCallScore ? "Atinge a referência da 1ª chamada" :
+      "Atinge a faixa publicada";
+    const band = '<div class="meter" aria-hidden="true"><span class="range" style="left:' + position(min) + '%;width:' + (position(max) - position(min)) + '%"></span>' +
+      (allowed ? '<span class="pin" style="left:' + position(score) + '%"></span>' : "") + '</div>';
+    return '<div class="compare-row"><div class="compare-title"><strong>' + year + '</strong><span>' + rows.length + ' registros · ' + format(min) + ' a ' + format(max) + '</span></div>' + band +
+      (allowed ? '<p class="verdict">' + verdict + '</p><p>' + referenceText(rows, score) + '</p>' : "") +
+      (result && score < min ? '<p class="score-gap">Faltam ' + format(min - score) + ' pts na nota final para a menor nota da amostra.</p>' : "") +
+      (result?.parts ? renderComponentGaps(rows, raw) : "") + '</div>';
+  }).join("");
+}
+
+function renderResult() {
+  byId("score-value").textContent = result ? format(result.score) : "—";
+  byId("score-note").textContent = !result ? "Preencha suas notas para comparar." :
+    !result.eligible ? "A nota informada não atende aos requisitos mínimos do edital." :
+    result.parts ? "Média simples das três provas, na escala de 0 a 100." : "Nota final informada.";
+  [...byId("breakdown").querySelectorAll("strong")].forEach((node, i) => {
+    node.textContent = result?.parts ? format(result.parts[i], 2) : "—";
+  });
+  renderComparison();
+}
+
+function filteredRows() {
+  return selectedYears().flatMap((year) => sliceByCalls(editions[year]).map((row) => [year, ...row]));
+}
+
+function renderHistory() {
+  const rows = filteredRows();
+  const {min, median, max} = summarize(rows.map((row) => row.slice(1)));
+  byId("stats").innerHTML = [["Maior nota", max], ["Mediana", median], ["Menor nota", min]].map(([label, score]) =>
+    '<div><span>' + label + '</span><strong>' + (rows.length ? format(score) : "—") + '</strong></div>'
+  ).join("");
+  byId("table-note").textContent = rows.length + " registros na amostra selecionada. Classificação conforme a edição de cada cartilha.";
+  const totalPages = Math.max(1, Math.ceil(rows.length / pageSize));
+  const pageRows = rows.slice((currentPage - 1) * pageSize, currentPage * pageSize);
+  byId("rows").innerHTML = pageRows.length ? pageRows.map(([year, rank, call, enem, port, ing, red, day1, bio, qui, fis, mat, day2, final, acertos]) => {
+    const values = [year, rank + "º", call + "ª", format(final), format(enem), acertos ?? '—', port, ing, format(red), format(day1), bio, qui, fis, mat, format(day2)];
+    return "<tr>" + values.map((item) => "<td>" + item + "</td>").join("") + "</tr>";
+  }).join("") : '<tr><td colspan="15">Sem registros para este recorte.</td></tr>';
+  byId("page").textContent = "Página " + currentPage + " de " + totalPages;
+  byId("prev").disabled = currentPage === 1;
+  byId("next").disabled = currentPage === totalPages;
+}
+
+function showResult(scroll) {
+  result = collectResult();
+  renderResult();
+  if (scroll && matchMedia("(max-width: 670px)").matches) byId("score").scrollIntoView({block:"start"});
+}
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  showResult(true);
+});
+form.addEventListener("change", (event) => {
+  if (event.target.name !== "modo") return;
+  result = null;
+  setMode();
+  renderResult();
+});
+form.addEventListener("input", (event) => {
+  if (event.target.name === "modo" || !result) return;
+  result = null;
+  renderResult();
+});
+byId("example").addEventListener("click", () => {
+  for (const [id, , , demo] of fields) byId(id).value = demo;
+  showResult(true);
+});
+byId("clear").addEventListener("click", () => {
+  form.reset();
+  result = null;
+  setMode();
+  renderResult();
+});
+for (const id of ["year", "calls"]) byId(id).addEventListener("change", () => {
+  currentPage = 1;
+  renderHistory();
+  renderAverages();
+  renderComparison();
+});
+byId("prev").addEventListener("click", () => { currentPage--; renderHistory(); });
+byId("next").addEventListener("click", () => { currentPage++; renderHistory(); });
+byId("gap-units").addEventListener("change", renderComparison);
+byId("enem-goal-grid").addEventListener("input", renderEnemGoals);
+const historyTabs = [byId("records-tab"), byId("averages-tab")];
+function selectHistoryTab(selected) {
+  for (const tab of historyTabs) {
+    const active = tab === selected;
+    tab.setAttribute("aria-selected", active);
+    tab.tabIndex = active ? 0 : -1;
+    byId(tab.getAttribute("aria-controls")).hidden = !active;
+  }
+}
+for (const tab of historyTabs) {
+  tab.addEventListener("click", () => selectHistoryTab(tab));
+  tab.addEventListener("keydown", (event) => {
+    const keys = {ArrowLeft: 1, ArrowRight: 1, Home: 0, End: 1};
+    if (!Object.hasOwn(keys, event.key)) return;
+    event.preventDefault();
+    const target = historyTabs[event.key.startsWith("Arrow") ? 1 - historyTabs.indexOf(tab) : keys[event.key]];
+    selectHistoryTab(target);
+    target.focus();
+  });
+}
+setMode();
+renderResult();
+renderHistory();
+renderAverages();
+</script></body></html>
